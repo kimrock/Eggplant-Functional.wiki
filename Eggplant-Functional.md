@@ -1,15 +1,18 @@
 # Eggplant Functional 소개
 * Eggplant는 영국/미국에 오피스를 두고 있는 자동화 솔루션 개발 업체입니다.
-* Eggplant Functional은 Eggplant의 여러 제품들 중 GUI 테스트 자동화 도구입니다.    
+* Eggplant Functional은 Eggplant의 여러 제품들 중 GUI 테스트 자동화 도구입니다.
+   * [공식 웹사이트: Customers](https://eggplant.io/customers)
+   * [공식 웹사이트: Case Studies](https://eggplant.io/cases)   
 <img src="https://user-images.githubusercontent.com/42508143/54876797-464cb980-4e59-11e9-8897-fd320839da2e.png" width="600" alt="official website">
 <br>
+<br>
 
-* 전 세계 약 650여 기업/조직에서 사용중이며, 2018년 Gartner와 Forrester에서 자동화도구 부문 글로벌 리더로 선정되었습니다.
-   * [공식 웹사이트: Customers](https://eggplant.io/customers)
-   * [공식 웹사이트: Case Studies](https://eggplant.io/cases)  
+* 전 세계 약 650여 기업/조직에서 사용중이며, 2018년 Gartner와 Forrester에서 자동화도구 부문 글로벌 리더로 선정되었습니다.  
 <img src="https://user-images.githubusercontent.com/42508143/54876841-12be5f00-4e5a-11e9-8858-17dc3d3a4c7a.jpg" width=600 alt="GartnerMQ">
 <br>
 <br>
+
+------
 
 * Eggplant Functional은 VNC(Virtual Network Computing)를 기반으로 동작합니다.
    * 따라서 VNC를 통해 네트워크로 GUI만 획득할 수 있으면, OS, 디바이스, 브라우저, 개발 언어의 제약 없이 자동화할 수 있습니다.
@@ -19,8 +22,11 @@
 <br>
 
 * Eggplant에서 개발한 'SenseTalk' 스크립트 언어로 자동화/테스트 코드를 작성합니다.
+   * 아래 스크립트는 연결된 기기 화면 내에서 "targetImage"를 '찾고 Tap'하는 예제입니다. 실제 동작은 같습니다.
    * `Tab "targetImage"` // "targetImage"를 연결된 SUT 화면 내에서 '찾고' '탭'하는 스크립트 예제입니다.
-   * `If imageFound(image:"targetImage",waitFor:5) then Tap FoundImageLocation()` // 동일한 동작
+   * `If imageFound(image:"targetImage",waitFor:5) then Tap FoundImageLocation()`
+<br>
+
 * Selenium WebDriver
 * ADB command
 <br>
