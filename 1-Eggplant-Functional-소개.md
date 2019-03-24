@@ -66,7 +66,7 @@
 
 ------
 # 트라이얼 라이선스 신청
-* Eggplant Functional 인스톨 패키지는 즉시 [다운로드](https://eggplant.io/eggplant-functional-downloads) 할 수 있으나, 활성화를 위해 라이선스 키가 필요합니다.
+* Eggplant Functional 인스톨러는 즉시 [다운로드](https://eggplant.io/eggplant-functional-downloads) 할 수 있으나, 활성화를 위해 라이선스 키가 필요합니다.
 * [신청 페이지](http://info.eggplant.io/try-eggplant)에서 30일 무료 트라이얼 라이선스를 요청할 수 있습니다.
 * Eggplant 세일즈팀에서 메일이 오면 *'Eggplant Functional Trial License Key'*를 원한다고 회신하면 아래와 같이 보내줍니다.
    > <img src="https://user-images.githubusercontent.com/42508143/54880374-5da29b80-4e87-11e9-9c56-e0851978b30e.png" width=450 alt="License key">
