@@ -71,6 +71,6 @@
 * Eggplant 세일즈팀에서 메일이 오면 *'Eggplant Functional Trial License Key'*를 원한다고 회신하면 아래와 같이 보내줍니다.
    > <img src="https://user-images.githubusercontent.com/42508143/54880374-5da29b80-4e87-11e9-9c56-e0851978b30e.png" width=450 alt="License key">
 * Eggplant Functional 실행 후 라이선스 키만 입력하고 'Add' 하면 제품 활성화 됩니다.
-* 트라이얼 기간이 지났는데 더 사용해보고 싶으시다면, 다시 한번 요청 메일을 보내보세요 :)
+* 트라이얼 기간이 지났는데 더 사용해보고 싶으시다면, 다시 한번 요청 메일을 보내보세요 👍 
 <br>
 <br>
