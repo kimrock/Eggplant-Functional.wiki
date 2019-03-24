@@ -22,8 +22,9 @@
 <br>
 
 * Eggplant에서 개발한 'SenseTalk' 스크립트 언어로 자동화/테스트 코드를 작성합니다.
-   * 아래 스크립트는 연결된 기기 화면 내에서 "targetImage"를 '찾고 Tap'하는 예제입니다. 실제 동작은 같습니다.
-   * `Tab "targetImage"` // "targetImage"를 연결된 SUT 화면 내에서 '찾고' '탭'하는 스크립트 예제입니다.
+   * 아래는 연결된 기기 화면 내에서 "targetImage"를 '찾고 Tap'하는 스크립트 예제입니다. 기대 결과는 모두 같습니다.
+   * `Tab "targetImage"`
+   * `Tab (image:"targetImage",waitFor:5)`
    * `If imageFound(image:"targetImage",waitFor:5) then Tap FoundImageLocation()`
 <br>
 
