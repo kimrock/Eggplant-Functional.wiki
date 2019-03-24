@@ -1,6 +1,6 @@
 # 소개
 * Eggplant Functional은 VNC 프로토콜을 기반으로 하는 GUI 테스트 자동화 도구입니다.  
-<center><img src="https://user-images.githubusercontent.com/42508143/54876797-464cb980-4e59-11e9-8897-fd320839da2e.png" width="600" alt="official website"></center>
+<center><img src="https://user-images.githubusercontent.com/42508143/54876797-464cb980-4e59-11e9-8897-fd320839da2e.png" width="800" alt="official website"></center>
 
 
 * 전 세계 약 650여 기업/조직에서 사용중이며, Gartner와 Forrester에서 자동화 도구 부문 글로벌 리더로 선정되었습니다. (2017-2018)
